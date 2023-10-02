@@ -1,5 +1,5 @@
 # **HELLO THERE**
-<img src="https://img.freepik.com/premium-photo/wonderful-nature-amazing-dreamworld-fantasy-childlike-dream-wonderland-dark-fantasy-dilemma_997220-632.jpg" 
+<img src="https://drive.google.com/file/d/1Df17KIofJqYZVhalAFcIFWkqMF3ggcqT/view?usp=drive_link" 
  width="100" height="100">
 ## THIS IS ABOUT ME
 

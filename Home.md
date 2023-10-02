@@ -1,5 +1,5 @@
 # **HELLO THERE**
-![](https://img.freepik.com/premium-photo/wonderful-nature-amazing-dreamworld-fantasy-childlike-dream-wonderland-dark-fantasy-dilemma_997220-632.jpg)
+![](https://img.freepik.com/premium-photo/wonderful-nature-amazing-dreamworld-fantasy-childlike-dream-wonderland-dark-fantasy-dilemma_997220-632.jpg =250x250)
 ## THIS IS ABOUT ME
 
 |**SI NO**|**`Name`**|
